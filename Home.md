@@ -4,4 +4,6 @@ Die FoE Toolbox ist mehr oder weniger eine 1:1 Kopie des bekannten FoE Helfer mi
 
 Die aktuelle Version ist immer unter hier zu finden: [Aktuelle Version](https://github.com/mikael-br/foe-toolbox/releases/latest)
 
-Eine Installationsanleitung ist hier zu finden: [Installation für Dummies](https://github.com/mikael-br/foe-toolbox/wiki/Installation-für-Dummies)
+Eine Installationsanleitung ist hier zu finden: [Installation für Dummies](Installation-für-Dummies)
+
+Logbuch der Änderungen: [Changelog](Changelog)
