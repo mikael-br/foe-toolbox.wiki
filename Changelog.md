@@ -1,3 +1,17 @@
+### 1.25.0.0
+**FoE-Helfer**
+- Alle Änderungen und Bugfixes bis einschließlich einschließlich Version 3.2.6.0 migriert
+
+**Bugfixes**
+  - Fenster bewegen Symbol wieder im Sprite
+  - Sabotage Button beim Besuch anderer Spieler wieder da
+  - IndexDB.loadPlayer wieder eingefügt
+  - Citymap: pulsieren funktioniert nur mit Übergabe der ActiveID des Gebäudes für die Toolbox!
+
+**Änderungen**
+- LB Rechner
+    - Eine Tabelle im Popup des Rechners (statt bisher drei für FPs, Meds und Gewinn)
+
 ### 1.24.0.0
 **Bugfix**
 - Allgemein
