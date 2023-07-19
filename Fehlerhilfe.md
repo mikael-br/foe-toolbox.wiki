@@ -2,6 +2,7 @@ Für die Fehlersuche ist es notwendig die Entwicklertools des Browsers zu öffne
 
 Die Entwicklertools finden sch im Chrome-Menü unter `Weitere Tools -> Entwicklertools`.
 
+Siehe auch: [[https://foe-helper.com/docs/de/workarounds/]]
 
 ### 1. Fenster öffnen sich nicht, viele Fehler in den Konsole der Entwicklertools
 
